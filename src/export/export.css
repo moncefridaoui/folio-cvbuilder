@@ -11,4 +11,6 @@
   .exp-sheet .tv{flex:1;display:flex;flex-direction:column;height:auto}.exp-sheet .tv-in{flex:1;display:flex;flex-direction:column;height:auto}.exp-sheet .tv-cols{flex:1;height:auto}
   .tv-item{break-inside:avoid}.tv h2{break-after:avoid}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .exp-sheet.single .tv-wrap{min-height:calc(var(--ph) - 1mm)}
+  body>*:not(#root){display:none!important}
 }
